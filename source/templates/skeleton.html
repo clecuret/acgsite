@@ -12,9 +12,9 @@
             <div class="col-lg-12">
                 <h1 class="page-header">{{ breadcrumbh1|raw }}
                 </h1>
-                <ol class="breadcrumb">
-                    <li itemscope itemtype="http://data-vocabulary.org/Breadcrumb"><a href="index.html" itemprop="url"><span itemprop="title">Accueil</span></a></li>
-                    <li class="active" itemscope itemtype="http://data-vocabulary.org/Breadcrumb"><span itemprop="title">{{breadcrumbtitle}}</span></li>
+                <ol class="breadcrumb" itemscope itemtype="https://schema.org/BreadcrumbList">
+                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a href="index.html" itemprop="item"><span itemprop="name">Accueil</span></a><meta itemprop="position" content="1"></li>
+                    <li class="active" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><span itemprop="name">{{breadcrumbtitle}}</span><meta itemprop="position" content="2"></li>
                 </ol>
             </div>
 
